@@ -24,7 +24,7 @@ pip install excel-mcp-server
 
 ## الكلمات اللي بتضيفها
 
-**987 عنصراً عربياً** (الدوال: 790، الثوابت: 197).
+**981 عنصراً عربياً** (الدوال: 786، الثوابت: 195).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -245,10 +245,6 @@ pip install excel-mcp-server
 | `يكسيل_مكب_سيرفير_وبجيكت_تولس_ريجيستير` | `excel_mcp.server.object_tools.register` | دالة |
 | `يكسيل_مكب_سيرفير_وركبوك_تولس_ريجيستير` | `excel_mcp.server.workbook_tools.register` | دالة |
 | `يكسيل_مكب_سيرفير_يماج_تولس_ريجيستير` | `excel_mcp.server.image_tools.register` | دالة |
-| `يكسيل_مكب_سيل_بودجيت_تشيك_وركبوك` | `excel_mcp.cell_budget.check_workbook` | دالة |
-| `يكسيل_مكب_سيل_بودجيت_سبيند_شيت` | `excel_mcp.cell_budget.spend_sheet` | دالة |
-| `يكسيل_مكب_سيل_بودجيت_سيل_بودجيت` | `excel_mcp.cell_budget.CellBudget` | دالة |
-| `يكسيل_مكب_سيل_بودجيت_سيل_بودجيت_سبيند` | `excel_mcp.cell_budget.CellBudget.spend` | دالة |
 | `يكسيل_مكب_شاريد_ترانسلاتور_شاريد_ترانسلاتور` | `excel_mcp.shared_translator.SharedTranslator` | دالة |
 | `يكسيل_مكب_شاريد_ترانسلاتور_شاريد_ترانسلاتور_ترانسلات_فورمولا` | `excel_mcp.shared_translator.SharedTranslator.translate_formula` | دالة |
 | `يكسيل_مكب_شاريد_ترانسلاتور_ينستال` | `excel_mcp.shared_translator.install` | دالة |
@@ -861,8 +857,6 @@ pip install excel-mcp-server
 | `يكسيل_مكب_سيرفير_فاليداتيون_MAX_بروبليمس` | `excel_mcp.server.validation.MAX_PROBLEMS` | ثابت |
 | `يكسيل_مكب_سيرفير_كسف_تولس_MAX_ليستيد` | `excel_mcp.server.csv_tools.MAX_LISTED` | ثابت |
 | `يكسيل_مكب_سيرفير_وركبوك_تولس_XLSX_MIME` | `excel_mcp.server.workbook_tools.XLSX_MIME` | ثابت |
-| `يكسيل_مكب_سيل_بودجيت_SHEET_MAIN_NS` | `excel_mcp.cell_budget.SHEET_MAIN_NS` | ثابت |
-| `يكسيل_مكب_سيل_بودجيت_وركشيت_TYPE` | `excel_mcp.cell_budget.WORKSHEET_TYPE` | ثابت |
 | `يكسيل_مكب_قيم_DATE_فورمات` | `excel_mcp.values.DATE_FORMAT` | ثابت |
 | `يكسيل_مكب_قيم_تاريخ_ووقت_فورمات` | `excel_mcp.values.DATETIME_FORMAT` | ثابت |
 | `يكسيل_مكب_كسول_ساورك_SHEET_MAIN_NS` | `excel_mcp.lazy_source.SHEET_MAIN_NS` | ثابت |
